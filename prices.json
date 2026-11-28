@@ -1,12 +1,12 @@
 {
-  "checked": "2026-11-27T19:56:01.689Z",
+  "checked": "2026-11-28T18:55:10.044Z",
   "items": {
     "https://www.goretroid.com/products/retroid-pocket-duo-handheld?variant=54778206093536": {
       "status": "ok",
       "price": 269,
       "currency": null,
       "inStock": true,
-      "checked": "2026-11-27T19:56:01.689Z"
+      "checked": "2026-11-28T18:55:10.044Z"
     },
     "https://www.amazon.com/dp/B000FZX93U": {
       "status": "blocked",
@@ -14,7 +14,7 @@
       "currency": "USD",
       "inStock": true,
       "checked": "2026-11-14T17:04:52.466Z",
-      "attempted": "2026-11-27T19:56:01.689Z"
+      "attempted": "2026-11-28T18:55:10.044Z"
     },
     "https://www.amazon.com/dp/B00522F2R2": {
       "status": "blocked",
@@ -22,7 +22,7 @@
       "currency": "USD",
       "inStock": true,
       "checked": "2026-11-22T18:29:33.229Z",
-      "attempted": "2026-11-27T19:56:01.689Z"
+      "attempted": "2026-11-28T18:55:10.044Z"
     },
     "https://www.amazon.com/dp/B073119ZSJ": {
       "status": "blocked",
@@ -30,15 +30,14 @@
       "currency": "USD",
       "inStock": true,
       "checked": "2026-11-14T17:04:52.466Z",
-      "attempted": "2026-11-27T19:56:01.689Z"
+      "attempted": "2026-11-28T18:55:10.044Z"
     },
     "https://www.amazon.com/dp/B0FCMHN6GM": {
-      "status": "blocked",
+      "status": "ok",
       "price": 999.95,
       "currency": "USD",
       "inStock": true,
-      "checked": "2026-11-22T18:29:33.229Z",
-      "attempted": "2026-11-27T19:56:01.689Z"
+      "checked": "2026-11-28T18:55:10.044Z"
     },
     "https://www.amazon.com/dp/B0CKG1JN7L": {
       "status": "blocked",
@@ -46,30 +45,29 @@
       "currency": "USD",
       "inStock": true,
       "checked": "2026-11-18T19:23:52.187Z",
-      "attempted": "2026-11-27T19:56:01.689Z"
+      "attempted": "2026-11-28T18:55:10.044Z"
     },
     "https://www.amazon.com/dp/B0GRGZ3HQ6": {
-      "status": "blocked",
-      "price": 79.99,
+      "status": "ok",
+      "price": 69.99,
       "currency": "USD",
       "inStock": true,
-      "checked": "2026-11-14T17:04:52.466Z",
-      "attempted": "2026-11-27T19:56:01.689Z"
+      "checked": "2026-11-28T18:55:10.044Z"
     },
     "https://www.amazon.com/dp/B0FV3HKG9P": {
-      "status": "ok",
+      "status": "blocked",
       "price": 667.95,
       "currency": "USD",
       "inStock": true,
-      "checked": "2026-11-27T19:56:01.689Z"
+      "checked": "2026-11-27T19:56:01.689Z",
+      "attempted": "2026-11-28T18:55:10.044Z"
     },
     "https://www.amazon.com/dp/B00CCHRJ2Q": {
-      "status": "blocked",
-      "price": 239,
+      "status": "ok",
+      "price": 219,
       "currency": "USD",
       "inStock": true,
-      "checked": "2026-11-14T17:04:52.466Z",
-      "attempted": "2026-11-27T19:56:01.689Z"
+      "checked": "2026-11-28T18:55:10.044Z"
     },
     "https://www.amazon.com/dp/B0CMQ8XBBR": {
       "status": "blocked",
@@ -77,29 +75,30 @@
       "currency": "USD",
       "inStock": true,
       "checked": "2026-11-11T18:41:24.543Z",
-      "attempted": "2026-11-27T19:56:01.689Z"
+      "attempted": "2026-11-28T18:55:10.044Z"
     },
     "https://www.amazon.com/dp/B07K4RC7X9": {
-      "status": "ok",
+      "status": "blocked",
       "price": 184,
       "currency": "USD",
       "inStock": true,
-      "checked": "2026-11-27T19:56:01.689Z"
+      "checked": "2026-11-27T19:56:01.689Z",
+      "attempted": "2026-11-28T18:55:10.044Z"
     },
     "https://www.amazon.com/dp/B0B2PGNY18": {
-      "status": "ok",
+      "status": "blocked",
       "price": 16.99,
       "currency": "USD",
       "inStock": true,
-      "checked": "2026-11-27T19:56:01.689Z"
+      "checked": "2026-11-27T19:56:01.689Z",
+      "attempted": "2026-11-28T18:55:10.044Z"
     },
     "https://www.amazon.com/dp/B0FKGVMBHB": {
-      "status": "blocked",
+      "status": "ok",
       "price": 149.99,
       "currency": "USD",
       "inStock": true,
-      "checked": "2026-11-14T17:04:52.466Z",
-      "attempted": "2026-11-27T19:56:01.689Z"
+      "checked": "2026-11-28T18:55:10.044Z"
     },
     "https://www.amazon.com/dp/0486253988": {
       "status": "blocked",
@@ -107,7 +106,7 @@
       "currency": "USD",
       "inStock": true,
       "checked": "2026-11-13T18:30:12.604Z",
-      "attempted": "2026-11-27T19:56:01.689Z"
+      "attempted": "2026-11-28T18:55:10.044Z"
     },
     "https://www.amazon.com/dp/9918956038": {
       "status": "blocked",
@@ -115,23 +114,21 @@
       "currency": "USD",
       "inStock": true,
       "checked": "2026-11-23T22:37:49.272Z",
-      "attempted": "2026-11-27T19:56:01.689Z"
+      "attempted": "2026-11-28T18:55:10.044Z"
     },
     "https://www.amazon.com/dp/0486247899": {
-      "status": "blocked",
+      "status": "ok",
       "price": 28.94,
       "currency": "USD",
       "inStock": true,
-      "checked": "2026-11-19T19:28:24.724Z",
-      "attempted": "2026-11-27T19:56:01.689Z"
+      "checked": "2026-11-28T18:55:10.044Z"
     },
     "https://www.amazon.com/dp/B0DTTBMLTF": {
-      "status": "blocked",
-      "price": 279.99,
+      "status": "ok",
+      "price": 259,
       "currency": "USD",
       "inStock": true,
-      "checked": "2026-11-11T18:41:24.543Z",
-      "attempted": "2026-11-27T19:56:01.689Z"
+      "checked": "2026-11-28T18:55:10.044Z"
     },
     "https://www.amazon.com/dp/B0DYJS9FR6": {
       "status": "blocked",
@@ -139,7 +136,7 @@
       "currency": "USD",
       "inStock": false,
       "checked": "2026-11-11T18:41:24.543Z",
-      "attempted": "2026-11-27T19:56:01.689Z"
+      "attempted": "2026-11-28T18:55:10.044Z"
     },
     "https://www.amazon.com/dp/B001M749TS": {
       "status": "blocked",
@@ -147,7 +144,7 @@
       "currency": "USD",
       "inStock": true,
       "checked": "2026-11-15T17:42:14.551Z",
-      "attempted": "2026-11-27T19:56:01.689Z"
+      "attempted": "2026-11-28T18:55:10.044Z"
     },
     "https://www.amazon.com/dp/B0031TWLNQ": {
       "status": "blocked",
@@ -155,7 +152,7 @@
       "currency": "USD",
       "inStock": true,
       "checked": "2026-11-24T21:09:47.960Z",
-      "attempted": "2026-11-27T19:56:01.689Z"
+      "attempted": "2026-11-28T18:55:10.044Z"
     },
     "https://www.amazon.com/dp/B08HMXMG2H": {
       "status": "blocked",
@@ -163,7 +160,7 @@
       "currency": "USD",
       "inStock": true,
       "checked": "2026-11-25T20:27:48.970Z",
-      "attempted": "2026-11-27T19:56:01.689Z"
+      "attempted": "2026-11-28T18:55:10.044Z"
     },
     "https://www.amazon.com/dp/0486233766": {
       "status": "blocked",
@@ -171,7 +168,7 @@
       "currency": "USD",
       "inStock": true,
       "checked": "2026-11-11T18:41:24.543Z",
-      "attempted": "2026-11-27T19:56:01.689Z"
+      "attempted": "2026-11-28T18:55:10.044Z"
     },
     "https://www.amazon.com/dp/0486268942": {
       "status": "blocked",
@@ -179,7 +176,7 @@
       "currency": "USD",
       "inStock": true,
       "checked": "2026-11-23T22:37:49.272Z",
-      "attempted": "2026-11-27T19:56:01.689Z"
+      "attempted": "2026-11-28T18:55:10.044Z"
     },
     "https://www.amazon.com/dp/3836507463": {
       "status": "blocked",
@@ -187,7 +184,7 @@
       "currency": "USD",
       "inStock": true,
       "checked": "2026-11-21T17:57:07.517Z",
-      "attempted": "2026-11-27T19:56:01.689Z"
+      "attempted": "2026-11-28T18:55:10.044Z"
     },
     "https://www.amazon.com/dp/B0DF86G21Z": {
       "status": "blocked",
@@ -195,7 +192,7 @@
       "currency": "USD",
       "inStock": true,
       "checked": "2026-11-11T18:41:24.543Z",
-      "attempted": "2026-11-27T19:56:01.689Z"
+      "attempted": "2026-11-28T18:55:10.044Z"
     },
     "https://www.amazon.com/dp/B00076PIVI": {
       "status": "blocked",
@@ -203,7 +200,7 @@
       "currency": "USD",
       "inStock": true,
       "checked": "2026-11-24T21:09:47.960Z",
-      "attempted": "2026-11-27T19:56:01.689Z"
+      "attempted": "2026-11-28T18:55:10.044Z"
     },
     "https://www.amazon.com/dp/B08R3QDVGC": {
       "status": "blocked",
@@ -211,7 +208,7 @@
       "currency": "USD",
       "inStock": true,
       "checked": "2026-11-24T21:09:47.960Z",
-      "attempted": "2026-11-27T19:56:01.689Z"
+      "attempted": "2026-11-28T18:55:10.044Z"
     },
     "https://www.amazon.com/dp/0486251888": {
       "status": "blocked",
@@ -219,7 +216,7 @@
       "currency": "USD",
       "inStock": true,
       "checked": "2026-11-26T20:09:46.215Z",
-      "attempted": "2026-11-27T19:56:01.689Z"
+      "attempted": "2026-11-28T18:55:10.044Z"
     },
     "https://www.amazon.com/dp/0486226476": {
       "status": "blocked",
@@ -227,7 +224,7 @@
       "currency": "USD",
       "inStock": true,
       "checked": "2026-11-11T18:41:24.543Z",
-      "attempted": "2026-11-27T19:56:01.689Z"
+      "attempted": "2026-11-28T18:55:10.044Z"
     },
     "https://www.amazon.com/dp/0486247260": {
       "status": "blocked",
@@ -235,7 +232,7 @@
       "currency": "USD",
       "inStock": true,
       "checked": "2026-11-20T19:05:30.911Z",
-      "attempted": "2026-11-27T19:56:01.689Z"
+      "attempted": "2026-11-28T18:55:10.044Z"
     },
     "https://www.amazon.com/dp/B0029U2PBQ": {
       "status": "blocked",
@@ -243,7 +240,7 @@
       "currency": "USD",
       "inStock": true,
       "checked": "2026-11-21T17:57:07.517Z",
-      "attempted": "2026-11-27T19:56:01.689Z"
+      "attempted": "2026-11-28T18:55:10.044Z"
     },
     "https://www.amazon.com/dp/0486260356": {
       "status": "blocked",
@@ -251,7 +248,7 @@
       "currency": "USD",
       "inStock": true,
       "checked": "2026-11-26T20:09:46.215Z",
-      "attempted": "2026-11-27T19:56:01.689Z"
+      "attempted": "2026-11-28T18:55:10.044Z"
     },
     "https://www.amazon.com/dp/0486245632": {
       "status": "blocked",
@@ -259,7 +256,7 @@
       "currency": "USD",
       "inStock": true,
       "checked": "2026-11-26T20:09:46.215Z",
-      "attempted": "2026-11-27T19:56:01.689Z"
+      "attempted": "2026-11-28T18:55:10.044Z"
     },
     "https://www.amazon.com/dp/0486262774": {
       "status": "blocked",
@@ -267,15 +264,14 @@
       "currency": "USD",
       "inStock": true,
       "checked": "2026-11-26T20:09:46.215Z",
-      "attempted": "2026-11-27T19:56:01.689Z"
+      "attempted": "2026-11-28T18:55:10.044Z"
     },
     "https://www.amazon.com/dp/0486292223": {
-      "status": "blocked",
-      "price": 22.78,
+      "status": "ok",
+      "price": 29.95,
       "currency": "USD",
       "inStock": true,
-      "checked": "2026-11-11T18:41:24.543Z",
-      "attempted": "2026-11-27T19:56:01.689Z"
+      "checked": "2026-11-28T18:55:10.044Z"
     },
     "https://www.amazon.com/dp/B0CDQY96JY": {
       "status": "blocked",
@@ -283,7 +279,7 @@
       "currency": "USD",
       "inStock": true,
       "checked": "2026-11-12T18:53:25.455Z",
-      "attempted": "2026-11-27T19:56:01.689Z"
+      "attempted": "2026-11-28T18:55:10.044Z"
     },
     "https://www.amazon.com/dp/B088N4WZ7S": {
       "status": "blocked",
@@ -291,7 +287,7 @@
       "currency": "USD",
       "inStock": true,
       "checked": "2026-11-26T20:09:46.215Z",
-      "attempted": "2026-11-27T19:56:01.689Z"
+      "attempted": "2026-11-28T18:55:10.044Z"
     }
   }
 }
